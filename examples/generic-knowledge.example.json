@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "knowledgeBase": {
+    "brand": "Example Site"
+  },
+  "assistant": {
+    "name": "Example Assistant",
+    "welcomeMessage": "Hi! How can I help?",
+    "fallback": "I couldn't find that in the website information."
+  },
+  "organization": {
+    "name": "Example Site"
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name": "Example Product",
+      "price": 100,
+      "priceDisplay": "₹100",
+      "description": "An example item.",
+      "category": "products"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are your hours?",
+      "answer": "We are open from 9 AM to 5 PM.",
+      "aliases": [
+        "opening times"
+      ]
+    }
+  ],
+  "conversationIntents": [
+    {
+      "id": "greeting",
+      "examples": [
+        "hello",
+        "hi"
+      ],
+      "answer": "Hello! What can I help you find?"
+    }
+  ],
+  "navigation": {
+    "routes": [
+      {
+        "id": "products",
+        "label": "Products",
+        "path": "/products",
+        "aliases": [
+          "products",
+          "catalogue"
+        ]
+      }
+    ]
+  }
+}

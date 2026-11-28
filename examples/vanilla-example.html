@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebsiteBot - Vanilla HTML Example</title>
+  <link rel="stylesheet" href="../dist/styles.css" />
+</head>
+<body style="font-family: system-ui, sans-serif; padding: 40px; background: #f8fafc;">
+  <h1>My Awesome Website</h1>
+  <p>The website bot is loaded below with an interactive cursor-following mascot and knowledge search!</p>
+
+  <script type="module">
+    import { initWebsiteBot } from '../dist/index.js'
+
+    initWebsiteBot({
+      knowledge: './generic-knowledge.example.json',
+      assistantId: 'vanilla-demo',
+      theme: {
+        primaryColor: '#015de4',
+        headerTitle: 'Site Assistant',
+      },
+      mascot: {
+        idleTimeoutSeconds: 12,
+        idlePhrases: ['Can I help you find anything?', 'Check out our products!'],
+      },
+    })
+  </script>
+</body>
+</html>

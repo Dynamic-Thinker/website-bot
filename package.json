@@ -1,0 +1,78 @@
+{
+  "name": "website-bot",
+  "version": "1.0.0",
+  "description": "Universal interactive website chatbot library with an animated cursor-following mascot or custom trigger, fuzzy knowledge retrieval, fully customizable UI, and automatic page navigation.",
+  "keywords": [
+    "chatbot",
+    "mascot",
+    "react",
+    "widget",
+    "knowledge-base",
+    "website-assistant",
+    "animated",
+    "chat-widget",
+    "ai-chatbot",
+    "fuzzy-search"
+  ],
+  "author": "Ashraq M",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dynamic-Thinker/website-bot.git"
+  },
+  "homepage": "https://github.com/Dynamic-Thinker/website-bot#readme",
+  "bugs": {
+    "url": "https://github.com/Dynamic-Thinker/website-bot/issues"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').copyFileSync('src/styles.css','dist/styles.css')\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": false
+    },
+    "react-dom": {
+      "optional": false
+    }
+  },
+  "dependencies": {
+    "fuse.js": "^7.1.0"
+  },
+  "devDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
